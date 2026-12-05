@@ -7,14 +7,16 @@ Silence Cutter analyse l'audio avec FFmpeg, calcule les passages à garder et re
 propre, sans toucher à l'original.
 
 <p align="center">
-  <img src="docs/panneau.png" alt="Interface du panneau Silence Cutter" width="300">
-  <br><sub>Le panneau dans Premiere Pro (exemple d'affichage après une analyse)</sub>
+  <img src="docs/demo.gif" alt="Démonstration de Silence Cutter dans Premiere Pro" width="760">
+  <br><sub>Démo réelle (accélérée) : sur une vidéo face caméra, 112 silences retirés — <b>6 min 44 s → 1 min 33 s</b></sub>
 </p>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![ExtendScript](https://img.shields.io/badge/ExtendScript-Adobe-red)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-node%3Atest-brightgreen)
+
+<p align="center"><img src="docs/panneau.png" alt="Interface du panneau" width="280"></p>
 
 ## Fonctionnalités
 

@@ -8,7 +8,7 @@ propre, sans toucher à l'original.
 
 <p align="center">
   <img src="docs/demo.gif" alt="Démonstration de Silence Cutter dans Premiere Pro" width="760">
-  <br><sub>Démo réelle (accélérée) : sur une vidéo face caméra, 112 silences retirés — <b>6 min 44 s → 1 min 33 s</b></sub>
+  <br><sub>Démo réelle (accélérée) : sur une vidéo face caméra, 115 silences retirés — <b>6 min 44 s → 1 min 28 s</b></sub>
 </p>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)

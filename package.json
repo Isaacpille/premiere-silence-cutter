@@ -1,0 +1,9 @@
+{
+  "name": "premiere-silence-cutter",
+  "version": "0.2.0",
+  "description": "Panneau Premiere Pro qui coupe automatiquement les silences avec FFmpeg",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/engine.test.js"
+  }
+}

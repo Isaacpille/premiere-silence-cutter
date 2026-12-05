@@ -80,4 +80,4 @@ Premiere lancé, ouvre `http://localhost:8088` dans Chrome pour voir la console 
 
 ---
 
-Projet personnel d'[Isaac Pille-Yard](https://www.linkedin.com/in/isaac-pille-yard-0ba214436/), étudiant en BUT Informatique, développé avec l'aide de l'IA.
+Projet personnel d'[Isaac Pille-Yard](https://www.linkedin.com/in/isaac-pille-yard/), étudiant en BUT Informatique, développé avec l'aide de l'IA.
